@@ -119,3 +119,7 @@ Maintainers can verify the exact patch, ZIP and image dimensions with
 example is included under `.github` for accounts with workflow publishing access.
 
 Project by [RetchERez](https://github.com/RetchERez).
+
+---
+
+Unofficial fan project. Ownership, reuse and warranty: [legal notice](LEGAL.md)
